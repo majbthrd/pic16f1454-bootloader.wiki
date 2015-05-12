@@ -20,9 +20,9 @@ These demonstrate how the bootloader can be used and perhaps serve as a basis or
 
 More apps include:
 
-[http://www.2x4logic.com/dapper.html](Dapper Miser) (closed source CMSIS-DAP ARM debugger)
+[Dapper Miser](http://www.2x4logic.com/dapper.html) (closed source CMSIS-DAP ARM debugger)
 
-[http://sourceforge.net/projects/typetwo/](ANSI meter reader) (CDC-based device) 
+[ANSI meter reader](http://sourceforge.net/projects/typetwo/) (CDC-based device) 
 
 All Wiki content and images are (C) Copyright Peter Lawrence All Rights Reserved
 Redistribution without permission is not authorized
