@@ -2,8 +2,8 @@
 
 Upon power-up, the firmware goes into BOOTLOADER mode if either:
 
-    it is detected that the user has pressed the recovery switch
-    the user code image fails a CRC check 
+* it is detected that the user has pressed the recovery switch
+* the user code image fails a CRC check 
 
 In BOOTLOADER mode, the device enumerates as a vendor-defined HID device (multi-OS compatible)
 
@@ -11,8 +11,8 @@ In BOOTLOADER mode, the device enumerates as a vendor-defined HID device (multi-
 
 Upon power-up, the firmware goes into USERIMAGE mode if the following conditions are true:
 
-    it has not been detected that the user has pressed the recovery switch
-    the user code passes a CRC check 
+* it has not been detected that the user has pressed the recovery switch
+* the user code passes a CRC check 
 
 Code branches directly to the user code at 0x1000. This is compatible with the XC8 compiler option "--CODEOFFSET".
 
