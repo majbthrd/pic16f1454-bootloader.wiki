@@ -10,3 +10,4 @@ What makes this bootloader more useful than other existing bootloaders for the P
 
 All Wiki content and images are (C) Copyright Peter Lawrence All Rights Reserved
 Redistribution without permission is not authorized
+![](http://www.2x4logic.com/whatdot.gif)
