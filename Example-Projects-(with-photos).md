@@ -1,4 +1,4 @@
-Whether you like them or hate them, here are some personal project where I used the pic16f1454-bootloader and example code available via this project site.  How could you use the PIC16F1454 in your projects?
+Whether you like them or hate them, here are some personal projects where I used the pic16f1454-bootloader and example code available via this project site.  How could you use the PIC16F1454 in your projects?
 
 # foot-activated keyboard
 
@@ -23,7 +23,7 @@ This PCB plugs into a solderless breadboard and connects to a USB extension cabl
 
 ![Dapper Miser](https://raw.githubusercontent.com/majbthrd/pic16f1454-bootloader/master/wiki/images/projects/mmdapper2015.jpg)
 
-I believe this to be the least expensive ARM development board with integrated debugger.  A PIC16F1454 works as a CMSIS-DAP debug interface for an ARM Cortex-M0 processor.
+I believe this to be the least expensive to manufacture ARM development board with integrated debugger in the world.  A PIC16F1454 works as a CMSIS-DAP debug interface for an ARM Cortex-M0 processor.
 
 # ANSI C12.18 Type 2 Optical Port adapter
 
