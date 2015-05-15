@@ -17,7 +17,7 @@ This device has two PIC16F1454; each has the "minimalCDC" example loaded.  They 
 ![bare-bones PIC16F1454 breakout](https://raw.githubusercontent.com/majbthrd/pic16f1454-bootloader/master/wiki/images/projects/mmblink0.jpg)
 
 This PCB plugs into a solderless breadboard and connects to a USB extension cable.  I used it to develop the 
-"blink0" and "somepixel" projects.
+["blink0"](https://github.com/majbthrd/blink0) and ["somepixel"](https://github.com/majbthrd/somepixel) projects.
 
 # Dapper Miser
 
