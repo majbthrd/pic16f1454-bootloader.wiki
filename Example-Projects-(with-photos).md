@@ -1,4 +1,4 @@
-Whether you like them or hate them, here are some projects where I personally used the pic16f1454-bootloader and example code available via this project site.  How could you use the PIC16F1454 in your projects?
+Whether you like them or hate them, here are some personal project where I used the pic16f1454-bootloader and example code available via this project site.  How could you use the PIC16F1454 in your projects?
 
 # foot-activated keyboard
 
@@ -40,3 +40,5 @@ A PIC16F1454 to nRF24L01 adapter
 # ESP8266 programmer
 
 Why struggle with some generic USB to serial adapter when you could modify the "minimalCDC" example and use a PIC16F454 to not only provide the serial adapter, but provide the handshaking needed to reboot an ESP8266 into its firmware update mode?
+
+All Wiki content and images are (C) Copyright Peter Lawrence All Rights Reserved Redistribution without permission is not authorized
