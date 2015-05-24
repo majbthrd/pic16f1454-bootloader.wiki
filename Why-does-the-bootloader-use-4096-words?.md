@@ -7,9 +7,11 @@ The PIC16F1454/PIC16F1455/PIC16F1459 does provide such hardware-based write-prot
 * 512 words
 * 4096 words 
 
-4096 words is more than what should be needed for a USB bootloader. 512 words seems woefully too few.
+4096 words is more than what should be needed for a USB bootloader.
 
-What this means is that the maximum "app" size is more restricted than would be desirable.
+At the time (2013) that I wrote this bootloader in C, 512 words seemed woefully too few.  HOWEVER, I've since been proven wrong; it is possible to fit a USB bootloader into 512 words with hand-optimized assembly code.
+
+What this means is that the maximum "app" size for this particular project is more restricted than would be desirable.
 
 An intermediate value would have benefited the device.
 
