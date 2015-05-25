@@ -26,4 +26,3 @@ More apps include:
 
 All Wiki content and images are (C) Copyright Peter Lawrence All Rights Reserved
 Redistribution without permission is not authorized
-![](http://www.2x4logic.com/appdot.gif)
