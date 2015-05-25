@@ -1,6 +1,6 @@
 In addition to providing source code for the pic16f1454-bootloader, source code for example USB applications for the PIC16F1454 family is provided as well.
 
-The example code can be compiled in one of two ways: it includes project files for loading into MPLAB X, but it also includes a Makefile for experienced users. The example code is based on the excellent M-Stack written by Alan Ott of Signal 11 Software:
+The example code can be compiled in one of two ways: it includes project files for loading into MPLAB X, but it also includes a Makefile for experienced users. The example code is based on the [excellent M-Stack](https://github.com/signal11/m-stack)  written by Alan Ott of Signal 11 Software:
 
 [mouseplay](https://github.com/majbthrd/pic16f1454-bootloader/tree/master/example-apps/mouseplay): an emulated mouse that runs the cursor around in circles
 
