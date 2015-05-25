@@ -4,7 +4,7 @@ The example code can be compiled in one of two ways: it includes project files f
 
 [mouseplay](https://github.com/majbthrd/pic16f1454-bootloader/tree/master/example-apps/mouseplay): an emulated mouse that runs the cursor around in circles
 
-[customHID](https://github.com/majbthrd/pic16f1454-bootloader/tree/master/example-apps/customHID): a vendor-defined custom HID example that is compatible with HIDAPI This may be a starting point for a "driver-less" USB project.
+[customHID](https://github.com/majbthrd/pic16f1454-bootloader/tree/master/example-apps/customHID): a vendor-defined custom HID example that is compatible with [HIDAPI](https://github.com/signal11/hidapi). This may be a starting point for a "driver-less" USB project.
 
 [passfob](https://github.com/majbthrd/pic16f1454-bootloader/tree/master/example-apps/passfob): an emulated keyboard that types out a string chosen at compile-time in response to a button press. The button is the same as the one used entering the bootloader; see the Wiki article "Hardware" for a conceptual schematic. The source code also demonstrates an optional way of monitoring the SCROLL-LOCK key to initiate a reboot into the bootloader without touching the hardware.
 
